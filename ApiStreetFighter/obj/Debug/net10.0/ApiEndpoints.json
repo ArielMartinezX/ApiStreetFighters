@@ -1,0 +1,128 @@
+[
+  {
+    "ContainingType": "ApiStreetFighter.Controllers.FighterController",
+    "Method": "Get",
+    "RelativePath": "api/fighter",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiStreetFighter.Controllers.FighterController",
+    "Method": "Post",
+    "RelativePath": "api/fighter",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "entityDTO",
+        "Type": "Application.DTOs.CreateUpdateEntityDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiStreetFighter.Controllers.FighterController",
+    "Method": "GetById",
+    "RelativePath": "api/fighter/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiStreetFighter.Controllers.FighterController",
+    "Method": "DeleteById",
+    "RelativePath": "api/fighter/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiStreetFighter.Controllers.FighterController",
+    "Method": "PutById",
+    "RelativePath": "api/fighter/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "entityDTO",
+        "Type": "Application.DTOs.CreateUpdateEntityDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiStreetFighter.Controllers.UserController",
+    "Method": "Login",
+    "RelativePath": "api/fighter/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "username",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "password",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiStreetFighter.Controllers.SWController",
+    "Method": "GetAll",
+    "RelativePath": "api/SW",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiStreetFighter.Controllers.SWController",
+    "Method": "GetByID",
+    "RelativePath": "api/SW/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

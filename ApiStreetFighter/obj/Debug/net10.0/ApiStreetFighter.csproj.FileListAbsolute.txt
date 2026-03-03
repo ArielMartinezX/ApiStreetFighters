@@ -1,0 +1,372 @@
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.csproj.AssemblyReference.cache
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.AssemblyInfoInputs.cache
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.AssemblyInfo.cs
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.csproj.CoreCompileInputs.cache
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\appsettings.json
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.staticwebassets.endpoints.json
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.exe
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.deps.json
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.runtimeconfig.json
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.dll
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.pdb
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\Application.dll
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\Models.dll
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\Repository.dll
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\Application.pdb
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\Repository.pdb
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\Models.pdb
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\scopedcss\bundle\ApiStreetFighter.styles.css
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\ApiStree.D4D5BF01.Up2Date
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.dll
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\refint\ApiStreetFighter.dll
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.pdb
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.genruntimeconfig.cache
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\ref\ApiStreetFighter.dll
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\AutoMapper.dll
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\marti\source\repos\ApiStreetFighter\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\appsettings.json
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.staticwebassets.endpoints.json
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.exe
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.deps.json
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.runtimeconfig.json
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.dll
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\AutoMapper.dll
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\Application.dll
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\Models.dll
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\Repository.dll
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\Application.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\Repository.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\bin\Debug\net10.0\Models.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.csproj.AssemblyReference.cache
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.AssemblyInfoInputs.cache
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.AssemblyInfo.cs
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.csproj.CoreCompileInputs.cache
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\scopedcss\bundle\ApiStreetFighter.styles.css
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\ApiStree.D4D5BF01.Up2Date
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.dll
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\refint\ApiStreetFighter.dll
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.genruntimeconfig.cache
+C:\Users\marti\source\repos\ApiStreetFighterV2\ApiStreetFighter\obj\Debug\net10.0\ref\ApiStreetFighter.dll
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.csproj.AssemblyReference.cache
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.AssemblyInfoInputs.cache
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.AssemblyInfo.cs
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.csproj.CoreCompileInputs.cache
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\appsettings.json
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.staticwebassets.endpoints.json
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.exe
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.deps.json
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.runtimeconfig.json
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.dll
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\AutoMapper.dll
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\Application.dll
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\Models.dll
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\Repository.dll
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\Application.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\Repository.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\Models.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\scopedcss\bundle\ApiStreetFighter.styles.css
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\ApiStree.D4D5BF01.Up2Date
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.dll
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\refint\ApiStreetFighter.dll
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.genruntimeconfig.cache
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\obj\Debug\net10.0\ref\ApiStreetFighter.dll
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\FluentValidation.dll
+C:\Users\marti\source\repos\ApiStreetFighterV3\ApiStreetFighter\bin\Debug\net10.0\FluentValidation.DependencyInjectionExtensions.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\appsettings.json
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.staticwebassets.endpoints.json
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.exe
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.deps.json
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.runtimeconfig.json
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\AutoMapper.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\FluentValidation.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\FluentValidation.DependencyInjectionExtensions.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\Application.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\Models.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\Repository.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\Application.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\Repository.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\bin\Debug\net10.0\Models.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.csproj.AssemblyReference.cache
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.AssemblyInfoInputs.cache
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.AssemblyInfo.cs
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.csproj.CoreCompileInputs.cache
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\scopedcss\bundle\ApiStreetFighter.styles.css
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\ApiStree.D4D5BF01.Up2Date
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\refint\ApiStreetFighter.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.genruntimeconfig.cache
+C:\Users\marti\source\repos\ApiStreetFighterV4\ApiStreetFighter\obj\Debug\net10.0\ref\ApiStreetFighter.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.csproj.AssemblyReference.cache
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.AssemblyInfoInputs.cache
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.AssemblyInfo.cs
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.csproj.CoreCompileInputs.cache
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\refint\ApiStreetFighter.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.staticwebassets.endpoints.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\appsettings.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.exe
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.deps.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.runtimeconfig.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\AutoMapper.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Dapper.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\FluentValidation.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\FluentValidation.DependencyInjectionExtensions.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Application.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Models.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Repository.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Application.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Repository.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\bin\Debug\net10.0\Models.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\scopedcss\bundle\ApiStreetFighter.styles.css
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\ApiStree.D4D5BF01.Up2Date
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.genruntimeconfig.cache
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd\ApiStreetFighter\obj\Debug\net10.0\ref\ApiStreetFighter.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\appsettings.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.staticwebassets.endpoints.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.exe
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.deps.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.runtimeconfig.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\ApiStreetFighter.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\AutoMapper.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Dapper.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\FluentValidation.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\FluentValidation.DependencyInjectionExtensions.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Application.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Models.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Repository.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Application.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Repository.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\bin\Debug\net10.0\Models.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.csproj.AssemblyReference.cache
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.AssemblyInfoInputs.cache
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.AssemblyInfo.cs
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.csproj.CoreCompileInputs.cache
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\scopedcss\bundle\ApiStreetFighter.styles.css
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\ApiStree.D4D5BF01.Up2Date
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\refint\ApiStreetFighter.dll
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.pdb
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\ApiStreetFighter.genruntimeconfig.cache
+C:\Users\marti\source\repos\ApiStreetFighterV4 - conexionbd - tarea resuelta\ApiStreetFighter\obj\Debug\net10.0\ref\ApiStreetFighter.dll

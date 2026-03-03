@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\marti\\source\\repos\\ApiStreetFighterV4 - conexionbd - tarea resuelta\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F840BB2D-4F35-1FE2-FC67-9EE976D6490B}|ApiStreetFighter\\ApiStreetFighter.csproj|c:\\users\\marti\\source\\repos\\apistreetfighterv4 - conexionbd - tarea resuelta\\apistreetfighter\\controllers\\fightercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F840BB2D-4F35-1FE2-FC67-9EE976D6490B}|ApiStreetFighter\\ApiStreetFighter.csproj|solutionrelative:apistreetfighter\\controllers\\fightercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|c:\\users\\marti\\source\\repos\\apistreetfighterv4 - conexionbd - tarea resuelta\\application\\commands\\getfighterbyidcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\commands\\getfighterbyidcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F840BB2D-4F35-1FE2-FC67-9EE976D6490B}|ApiStreetFighter\\ApiStreetFighter.csproj|c:\\users\\marti\\source\\repos\\apistreetfighterv4 - conexionbd - tarea resuelta\\apistreetfighter\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F840BB2D-4F35-1FE2-FC67-9EE976D6490B}|ApiStreetFighter\\ApiStreetFighter.csproj|solutionrelative:apistreetfighter\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE8F3387-4CAB-64ED-80E3-18319C5DCD81}|Repository\\Repository.csproj|c:\\users\\marti\\source\\repos\\apistreetfighterv4 - conexionbd - tarea resuelta\\repository\\fightersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE8F3387-4CAB-64ED-80E3-18319C5DCD81}|Repository\\Repository.csproj|solutionrelative:repository\\fightersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|c:\\users\\marti\\source\\repos\\apistreetfighterv4 - conexionbd - tarea resuelta\\application\\commands\\deletefightercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\commands\\deletefightercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FighterController.cs",
+              "DocumentMoniker": "C:\\Users\\marti\\source\\repos\\ApiStreetFighterV4 - conexionbd - tarea resuelta\\ApiStreetFighter\\Controllers\\FighterController.cs",
+              "RelativeDocumentMoniker": "ApiStreetFighter\\Controllers\\FighterController.cs",
+              "ToolTip": "C:\\Users\\marti\\source\\repos\\ApiStreetFighterV4 - conexionbd - tarea resuelta\\ApiStreetFighter\\Controllers\\FighterController.cs",
+              "RelativeToolTip": "ApiStreetFighter\\Controllers\\FighterController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAADwv0QAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T01:20:46.627Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FightersRepository.cs",
+              "DocumentMoniker": "C:\\Users\\marti\\source\\repos\\ApiStreetFighterV4 - conexionbd - tarea resuelta\\Repository\\FightersRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\FightersRepository.cs",
+              "ToolTip": "C:\\Users\\marti\\source\\repos\\ApiStreetFighterV4 - conexionbd - tarea resuelta\\Repository\\FightersRepository.cs",
+              "RelativeToolTip": "Repository\\FightersRepository.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA1wDMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T01:07:24.663Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\marti\\source\\repos\\ApiStreetFighterV4 - conexionbd - tarea resuelta\\ApiStreetFighter\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiStreetFighter\\appsettings.json",
+              "ToolTip": "C:\\Users\\marti\\source\\repos\\ApiStreetFighterV4 - conexionbd - tarea resuelta\\ApiStreetFighter\\appsettings.json",
+              "RelativeToolTip": "ApiStreetFighter\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-22T05:21:23.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DeleteFighterCommand.cs",
+              "DocumentMoniker": "C:\\Users\\marti\\source\\repos\\ApiStreetFighterV4 - conexionbd - tarea resuelta\\Application\\Commands\\DeleteFighterCommand.cs",
+              "RelativeDocumentMoniker": "Application\\Commands\\DeleteFighterCommand.cs",
+              "ToolTip": "C:\\Users\\marti\\source\\repos\\ApiStreetFighterV4 - conexionbd - tarea resuelta\\Application\\Commands\\DeleteFighterCommand.cs",
+              "RelativeToolTip": "Application\\Commands\\DeleteFighterCommand.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T05:04:25.031Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GetFighterByIdCommand.cs",
+              "DocumentMoniker": "C:\\Users\\marti\\source\\repos\\ApiStreetFighterV4 - conexionbd - tarea resuelta\\Application\\Commands\\GetFighterByIdCommand.cs",
+              "RelativeDocumentMoniker": "Application\\Commands\\GetFighterByIdCommand.cs",
+              "ToolTip": "C:\\Users\\marti\\source\\repos\\ApiStreetFighterV4 - conexionbd - tarea resuelta\\Application\\Commands\\GetFighterByIdCommand.cs",
+              "RelativeToolTip": "Application\\Commands\\GetFighterByIdCommand.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T05:05:47.483Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
